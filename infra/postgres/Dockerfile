@@ -1,7 +1,7 @@
 # PostgreSQL with pgBackRest for point-in-time recovery (Phase 7, task 7.7.2; ADR 011).
 # The same image runs the database (which archives every WAL segment as it completes) and the
 # backup service (scheduled full and differential backups into the same repository).
-FROM postgres:16.15-bookworm@sha256:d81f7b51697014367236d07ec58b54153fc28f828b72bf247fe5c7487520bcb0
+FROM postgres:16.16-bookworm@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
 
 # Debian security updates since the base image was built, then pgBackRest from the PostgreSQL
 # project's own repository (already configured in this image). The upstream gosu binary is
